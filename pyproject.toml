@@ -19,8 +19,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mohammed2345353/burnrate"
-Issues = "https://github.com/mohammed2345353/burnrate/issues"
+Homepage = "https://github.com/mohammed-saray/burnrate"
+Issues = "https://github.com/mohammed-saray/burnrate/issues"
 
 [project.scripts]
 burnrate = "burnrate.cli:main"
